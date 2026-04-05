@@ -38,6 +38,20 @@ let webpackConfig = {
     },
     configure: (webpackConfig) => {
 
+      // Disable postcss-svgo in CSS minimizer to avoid SVG parsing errors
+      // with URL-encoded inline SVGs in CSS
+      if (webpackConfig.optimization && webpackConfig.optimization.minimizer) {
+        webpackConfig.optimization.minimizer.forEach((minimizer) => {
+          if (minimizer.constructor && minimizer.constructor.name === 'CssMinimizerPlugin') {
+            minimizer.options = minimizer.options || {};
+            minimizer.options.minimizerOptions = {
+              ...minimizer.options.minimizerOptions,
+              preset: ['default', { svgo: false }],
+            };
+          }
+        });
+      }
+
       // Add ignored patterns to reduce watched directories
         webpackConfig.watchOptions = {
           ...webpackConfig.watchOptions,
