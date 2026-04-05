@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap');
+
+/* Custom AUVREO Colors */
+:root {
+  --auvreo-background: #340404;
+  --auvreo-light: #F4EDE4;
+  --auvreo-card: #ECE2D5;
+  --auvreo-gold: #C9A44C;
+  --auvreo-deep-red: #8B1E1E;
+  --auvreo-button-red: #B83333;
+  --auvreo-black: #000000;
+  --auvreo-white: #FFFFFF;
+  
+  /* Shadcn overrides */
+  --background: 0 0% 100%;
+  --foreground: 0 0% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 3.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 3.9%;
+  --primary: 42 52% 54%;
+  --primary-foreground: 0 0% 0%;
+  --secondary: 0 65% 33%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 30 25% 93%;
+  --muted-foreground: 0 100% 13%;
+  --accent: 0 53% 46%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 42 52% 54%;
+  --input: 0 0% 89.8%;
+  --ring: 42 52% 54%;
+  --radius: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--auvreo-background);
+  color: var(--auvreo-light);
+}
+
+/* Typography Classes */
+.font-heading {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-body {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Gold Glow Effects */
+.gold-glow {
+  text-shadow: 0 0 20px rgba(201, 164, 76, 0.5), 0 0 40px rgba(201, 164, 76, 0.3);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(201, 164, 76, 0.3), inset 0 0 15px rgba(201, 164, 76, 0.1);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--auvreo-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--auvreo-gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--auvreo-deep-red);
+}
+
+/* Selection Color */
+::selection {
+  background-color: var(--auvreo-gold);
+  color: var(--auvreo-black);
+}
+
+/* Custom Utility Classes */
+.text-shadow-gold {
+  text-shadow: 0 0 30px rgba(201, 164, 76, 0.4);
+}
+
+.backdrop-blur-gold {
+  backdrop-filter: blur(12px);
+  background-color: rgba(52, 4, 4, 0.8);
+}
+
+/* Animation for reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+}
+
+@layer utilities {
+  .pattern-madhubani {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 L35 15 L45 15 L37 22 L40 32 L30 26 L20 32 L23 22 L15 15 L25 15 Z' fill='none' stroke='%23C9A44C' stroke-width='0.5' opacity='0.15'/%3E%3Ccircle cx='30' cy='30' r='8' fill='none' stroke='%23C9A44C' stroke-width='0.5' opacity='0.1'/%3E%3C/svg%3E");
+  }
+  
+  .pattern-dots {
+    background-image: radial-gradient(circle, rgba(201, 164, 76, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}

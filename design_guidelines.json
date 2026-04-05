@@ -1,0 +1,145 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury)",
+  "typography": {
+    "headings": {
+      "fontFamily": "Cormorant Garamond, serif",
+      "weights": ["400", "600", "700"],
+      "usage": "Use for all major section titles, H1-H3, to evoke a premium, diplomatic, and international feel."
+    },
+    "body": {
+      "fontFamily": "Outfit, sans-serif",
+      "weights": ["300", "400", "500"],
+      "usage": "Use for all body text, buttons, and data to ensure high legibility and a modern contrast."
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl tracking-tight leading-none",
+      "h2": "text-3xl md:text-5xl tracking-tight",
+      "h3": "text-2xl md:text-3xl",
+      "body": "text-base md:text-lg leading-relaxed",
+      "small": "text-sm uppercase tracking-[0.2em]"
+    }
+  },
+  "colors": {
+    "background": "#340404",
+    "foreground": "#F4EDE4",
+    "card": "#ECE2D5",
+    "cardForeground": "#000000",
+    "primary": "#C9A44C",
+    "primaryForeground": "#000000",
+    "secondary": "#8B1E1E",
+    "secondaryForeground": "#FFFFFF",
+    "accent": "#B83333",
+    "accentForeground": "#FFFFFF",
+    "muted": "#F4EDE4",
+    "mutedForeground": "#340404"
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous spacing. Sections should feel grand and uncluttered. Use py-24 or py-32 for major section padding.",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "bento_grid": "For committees and pricing, use subtle bento-style layouts or grid-cols-1 md:grid-cols-2 lg:grid-cols-3 with wide gap-8."
+  },
+  "components": {
+    "cards": {
+      "background": "bg-[#ECE2D5]",
+      "border": "border border-[#C9A44C]/30",
+      "radius": "rounded-none",
+      "shadow": "shadow-xl shadow-black/20 hover:shadow-[0_0_20px_rgba(201,164,76,0.15)] transition-all duration-500",
+      "hover": "-translate-y-2",
+      "special": "Must include Indian-style decorative corners or top borders (use SVGs or CSS borders) to mimic Pichwai art."
+    },
+    "buttons": {
+      "primary": "bg-[#B83333] text-white hover:bg-[#8B1E1E] rounded-none border border-[#C9A44C] px-8 py-4 uppercase tracking-widest text-sm hover:shadow-[0_0_15px_rgba(201,164,76,0.4)] transition-all",
+      "outline": "border border-[#C9A44C] text-[#C9A44C] hover:bg-[#C9A44C] hover:text-[#340404] rounded-none px-8 py-4 uppercase tracking-widest text-sm transition-all"
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "url": "https://customer-assets.emergentagent.com/job_a3a1a2e2-d74e-4f28-911b-dea7b99bca04/artifacts/7v43x337_auvreo%20iys%20logo.png",
+        "description": "AUVREO IYS Official Logo",
+        "category": "logo",
+        "usage": "Splash screen center and navigation header."
+      },
+      {
+        "url": "https://images.pexels.com/photos/16892574/pexels-photo-16892574.jpeg",
+        "description": "Qutub Minar Architecture",
+        "category": "background",
+        "usage": "Venue Section or mixed into dark hero with heavy overlay."
+      },
+      {
+        "url": "https://images.pexels.com/photos/12573411/pexels-photo-12573411.jpeg",
+        "description": "Rich red and gold texture",
+        "category": "texture",
+        "usage": "Use as a very low opacity background texture in the Hero or Footer."
+      }
+    ],
+    "icons_library": "lucide-react"
+  },
+  "motion": {
+    "splash_screen": "Logo fade in, text animation staggered, gold line draw using framer-motion svg path length animation.",
+    "scroll": "Fade-in and subtle slide-up on scroll (using framer-motion whileInView).",
+    "parallax": "Use framer-motion scroll-linked transforms for floating art elements (Ashoka Chakra, mini monuments).",
+    "hover": "Cards lift (-translate-y-2), buttons glow."
+  },
+  "sections": [
+    {
+      "name": "Splash Screen",
+      "layout": "Flex center, h-screen fixed, z-50 bg-[#340404]",
+      "elements": "Logo, Motto (विष्वम् एक मंचम्), Gold line animation, 'Enter Summit' CTA button"
+    },
+    {
+      "name": "Navigation",
+      "layout": "Sticky top-0 z-40, backdrop-blur-xl bg-[#340404]/80 border-b border-[#C9A44C]/20",
+      "elements": "Logo left, Links center, Apply right"
+    },
+    {
+      "name": "Hero Landing",
+      "layout": "h-screen, relative, flex items-center justify-center bg-[#340404]",
+      "elements": "Huge typography, Ashoka Chakra outline floating background, line art SVGs, Parallax scroll."
+    },
+    {
+      "name": "About Section",
+      "layout": "bg-[#F4EDE4] text-[#340404] py-24 md:py-32",
+      "elements": "Split layout: Text on left, imagery or large quote on right."
+    },
+    {
+      "name": "Committees",
+      "layout": "bg-[#340404] py-24 md:py-32",
+      "elements": "Grid of cards (bg-[#ECE2D5] text-[#000000]), gold borders, elegant typography."
+    },
+    {
+      "name": "Delegate Packages",
+      "layout": "bg-[#F4EDE4] text-[#340404] py-24 md:py-32",
+      "elements": "Pricing tiers. Emphasize Premium/International."
+    },
+    {
+      "name": "What Delegates Get & Add-ons",
+      "layout": "bg-[#340404] py-24 md:py-32",
+      "elements": "Checklist style layout with gold accent icons."
+    },
+    {
+      "name": "Venue",
+      "layout": "bg-[#F4EDE4] py-24 md:py-32",
+      "elements": "Delhi monumental references."
+    },
+    {
+      "name": "Apply & Footer",
+      "layout": "bg-[#000000] py-16 text-white border-t border-[#C9A44C]/30",
+      "elements": "Madhubani pattern SVG border, contact buttons."
+    }
+  ],
+  "accessibility": {
+    "contrast": "Ensure white/gold text on #340404 has sufficient contrast. Ensure black text on #ECE2D5.",
+    "motion": "Respect prefers-reduced-motion for all framer-motion elements."
+  },
+  "instructions_to_main_agent": [
+    "Install and use `framer-motion` for the animations.",
+    "Use framer-motion heavily for the requested animations: splash screen gold line drawing, floating elements parallax, and scroll fade-ins.",
+    "Since exact Indian line art images couldn't be AI generated, you MUST create minimalist SVG components (e.g. abstract lotus, simple arches, Ashoka chakra) directly in the code using custom SVG paths and color them with #C9A44C to act as the 'line art' decorations.",
+    "For the Footer Madhubani pattern and card borders, construct simple geometric borders or repeating SVG patterns using the provided color palette.",
+    "Ensure the application of 'text-shadow' and 'box-shadow' on gold elements to give them a premium glow effect on the dark #340404 background.",
+    "Motto 'विष्वम् एक मंचम्' should be styled elegantly, possibly alongside English text.",
+    "Add data-testid attributes to all interactive elements."
+  ]
+}
