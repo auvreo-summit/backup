@@ -1,0 +1,9 @@
+[build]
+  base = "frontend"
+  command = "npm install --legacy-peer-deps && npx craco build"
+  publish = "build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
